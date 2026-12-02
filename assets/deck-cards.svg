@@ -1,0 +1,231 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 230" width="880" height="230" shape-rendering="crispEdges">
+  <style>
+    @keyframes floatCard {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    .cardFloat { animation: floatCard 3.2s ease-in-out infinite; }
+  </style>
+  
+  <g class="cardFloat" style="animation-delay:0.00s">
+    <!-- Card outer pixel border -->
+    <rect x="14" y="8" width="198" height="210" fill="#4A154B"/>
+    <rect x="12" y="10" width="202" height="206" fill="#4A154B"/>
+    <rect x="16" y="12" width="194" height="202" fill="#FFD54F"/>
+    <rect x="20" y="16" width="186" height="194" fill="#FF85C0"/>
+
+    <!-- Header bar -->
+    <rect x="26" y="22" width="174" height="20" fill="#4A154B"/>
+    <rect x="28" y="24" width="170" height="16" fill="#FF3D9A"/>
+    <text x="113" y="35" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="9.5" font-weight="900" fill="#FFFDE7">EFFECT · IT BA</text>
+
+    <!-- Art panel -->
+    <rect x="26" y="48" width="174" height="82" fill="#4A154B"/>
+    <rect x="28" y="50" width="170" height="78" fill="#FFF4F9"/>
+    <rect x="34" y="56" width="158" height="66" fill="#FFE0F0"/>
+    <g>
+<rect x="98" y="72" width="30" height="6" fill="#4A154B"/>
+<rect x="92" y="78" width="6" height="6" fill="#4A154B"/>
+<rect x="98" y="78" width="30" height="6" fill="#FFD54F"/>
+<rect x="128" y="78" width="6" height="6" fill="#4A154B"/>
+<rect x="86" y="84" width="6" height="6" fill="#4A154B"/>
+<rect x="92" y="84" width="6" height="6" fill="#FFD54F"/>
+<rect x="98" y="84" width="30" height="6" fill="#FFFDE7"/>
+<rect x="128" y="84" width="6" height="6" fill="#FFD54F"/>
+<rect x="134" y="84" width="6" height="6" fill="#4A154B"/>
+<rect x="86" y="90" width="6" height="6" fill="#4A154B"/>
+<rect x="92" y="90" width="6" height="6" fill="#FFD54F"/>
+<rect x="98" y="90" width="6" height="6" fill="#FFFDE7"/>
+<rect x="104" y="90" width="18" height="6" fill="#FF3D9A"/>
+<rect x="122" y="90" width="6" height="6" fill="#FFFDE7"/>
+<rect x="128" y="90" width="6" height="6" fill="#FFD54F"/>
+<rect x="134" y="90" width="6" height="6" fill="#4A154B"/>
+<rect x="86" y="96" width="6" height="6" fill="#4A154B"/>
+<rect x="92" y="96" width="6" height="6" fill="#FFD54F"/>
+<rect x="98" y="96" width="6" height="6" fill="#FFFDE7"/>
+<rect x="104" y="96" width="18" height="6" fill="#FF3D9A"/>
+<rect x="122" y="96" width="6" height="6" fill="#FFFDE7"/>
+<rect x="128" y="96" width="6" height="6" fill="#FFD54F"/>
+<rect x="134" y="96" width="6" height="6" fill="#4A154B"/>
+<rect x="92" y="102" width="6" height="6" fill="#4A154B"/>
+<rect x="98" y="102" width="6" height="6" fill="#FFD54F"/>
+<rect x="104" y="102" width="6" height="6" fill="#FFFDE7"/>
+<rect x="110" y="102" width="6" height="6" fill="#FFD54F"/>
+<rect x="116" y="102" width="6" height="6" fill="#FFFDE7"/>
+<rect x="122" y="102" width="6" height="6" fill="#FFD54F"/>
+<rect x="128" y="102" width="6" height="6" fill="#4A154B"/>
+<rect x="98" y="108" width="6" height="6" fill="#4A154B"/>
+<rect x="104" y="108" width="6" height="6" fill="#FFD54F"/>
+<rect x="110" y="108" width="6" height="6" fill="#FFFDE7"/>
+<rect x="116" y="108" width="6" height="6" fill="#FFD54F"/>
+<rect x="122" y="108" width="6" height="6" fill="#4A154B"/>
+<rect x="104" y="114" width="18" height="6" fill="#4A154B"/>
+</g>
+
+    <!-- Info box -->
+    <rect x="26" y="136" width="174" height="74" fill="#4A154B"/>
+    <rect x="28" y="138" width="170" height="70" fill="#FFF8FB"/>
+    <text x="113" y="153" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="11" font-weight="900" fill="#C2185B">GAME TRUST &amp;</text>
+    <text x="113" y="166" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="11" font-weight="900" fill="#C2185B">DISPUTE HUB</text>
+    <text x="113" y="180" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="9.2" font-weight="700" fill="#4A154B">BABOK v3 · BPMN 2.0</text>
+    <text x="113" y="191" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="9.2" font-weight="700" fill="#4A154B">UML · ERD · OpenAPI</text>
+    <text x="113" y="204" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="9" font-weight="900" fill="#AD1457">ATK/3000  DEF/2800</text>
+  </g>
+  <g class="cardFloat" style="animation-delay:0.25s">
+    <!-- Card outer pixel border -->
+    <rect x="232" y="8" width="198" height="210" fill="#4A154B"/>
+    <rect x="230" y="10" width="202" height="206" fill="#4A154B"/>
+    <rect x="234" y="12" width="194" height="202" fill="#FFD54F"/>
+    <rect x="238" y="16" width="186" height="194" fill="#FF66B2"/>
+
+    <!-- Header bar -->
+    <rect x="244" y="22" width="174" height="20" fill="#4A154B"/>
+    <rect x="246" y="24" width="170" height="16" fill="#D81B60"/>
+    <text x="331" y="35" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="9.5" font-weight="900" fill="#FFFDE7">BOSS · WEB GAME</text>
+
+    <!-- Art panel -->
+    <rect x="244" y="48" width="174" height="82" fill="#4A154B"/>
+    <rect x="246" y="50" width="170" height="78" fill="#FFF4F9"/>
+    <rect x="252" y="56" width="158" height="66" fill="#FFE0F0"/>
+    <g>
+<rect x="322" y="72" width="18" height="6" fill="#4A154B"/>
+<rect x="316" y="78" width="6" height="6" fill="#4A154B"/>
+<rect x="322" y="78" width="18" height="6" fill="#FFD54F"/>
+<rect x="340" y="78" width="6" height="6" fill="#4A154B"/>
+<rect x="304" y="84" width="54" height="6" fill="#4A154B"/>
+<rect x="304" y="90" width="6" height="6" fill="#4A154B"/>
+<rect x="310" y="90" width="42" height="6" fill="#FFD54F"/>
+<rect x="352" y="90" width="6" height="6" fill="#4A154B"/>
+<rect x="310" y="96" width="6" height="6" fill="#4A154B"/>
+<rect x="316" y="96" width="12" height="6" fill="#FFD54F"/>
+<rect x="328" y="96" width="6" height="6" fill="#FF3D9A"/>
+<rect x="334" y="96" width="12" height="6" fill="#FFD54F"/>
+<rect x="346" y="96" width="6" height="6" fill="#4A154B"/>
+<rect x="316" y="102" width="6" height="6" fill="#4A154B"/>
+<rect x="322" y="102" width="6" height="6" fill="#FFD54F"/>
+<rect x="328" y="102" width="6" height="6" fill="#FF3D9A"/>
+<rect x="334" y="102" width="6" height="6" fill="#FFD54F"/>
+<rect x="340" y="102" width="6" height="6" fill="#4A154B"/>
+<rect x="322" y="108" width="6" height="6" fill="#4A154B"/>
+<rect x="328" y="108" width="6" height="6" fill="#FFD54F"/>
+<rect x="334" y="108" width="6" height="6" fill="#4A154B"/>
+<rect x="328" y="114" width="6" height="6" fill="#4A154B"/>
+</g>
+
+    <!-- Info box -->
+    <rect x="244" y="136" width="174" height="74" fill="#4A154B"/>
+    <rect x="246" y="138" width="170" height="70" fill="#FFF8FB"/>
+    <text x="331" y="153" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="11" font-weight="900" fill="#C2185B">YU-GI-OH!</text>
+    <text x="331" y="166" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="11" font-weight="900" fill="#C2185B">MILLENNIUM</text>
+    <text x="331" y="180" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="9.2" font-weight="700" fill="#4A154B">React · TypeScript</text>
+    <text x="331" y="191" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="9.2" font-weight="700" fill="#4A154B">Duel Arena &amp; Packs</text>
+    <text x="331" y="204" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="9" font-weight="900" fill="#AD1457">ATK/2900  DEF/2500</text>
+  </g>
+  <g class="cardFloat" style="animation-delay:0.50s">
+    <!-- Card outer pixel border -->
+    <rect x="450" y="8" width="198" height="210" fill="#4A154B"/>
+    <rect x="448" y="10" width="202" height="206" fill="#4A154B"/>
+    <rect x="452" y="12" width="194" height="202" fill="#FFD54F"/>
+    <rect x="456" y="16" width="186" height="194" fill="#F48FB1"/>
+
+    <!-- Header bar -->
+    <rect x="462" y="22" width="174" height="20" fill="#4A154B"/>
+    <rect x="464" y="24" width="170" height="16" fill="#9C27B0"/>
+    <text x="549" y="35" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="9.5" font-weight="900" fill="#FFFDE7">SPELL · DATA</text>
+
+    <!-- Art panel -->
+    <rect x="462" y="48" width="174" height="82" fill="#4A154B"/>
+    <rect x="464" y="50" width="170" height="78" fill="#FFF4F9"/>
+    <rect x="470" y="56" width="158" height="66" fill="#FFE0F0"/>
+    <g>
+<rect x="522" y="72" width="6" height="6" fill="#4A154B"/>
+<rect x="564" y="72" width="12" height="6" fill="#4A154B"/>
+<rect x="522" y="78" width="6" height="6" fill="#4A154B"/>
+<rect x="558" y="78" width="6" height="6" fill="#4A154B"/>
+<rect x="564" y="78" width="12" height="6" fill="#67E8F9"/>
+<rect x="522" y="84" width="6" height="6" fill="#4A154B"/>
+<rect x="540" y="84" width="12" height="6" fill="#4A154B"/>
+<rect x="558" y="84" width="6" height="6" fill="#4A154B"/>
+<rect x="564" y="84" width="12" height="6" fill="#67E8F9"/>
+<rect x="522" y="90" width="6" height="6" fill="#4A154B"/>
+<rect x="540" y="90" width="12" height="6" fill="#FF3D9A"/>
+<rect x="558" y="90" width="6" height="6" fill="#4A154B"/>
+<rect x="564" y="90" width="12" height="6" fill="#67E8F9"/>
+<rect x="522" y="96" width="6" height="6" fill="#4A154B"/>
+<rect x="534" y="96" width="6" height="6" fill="#4A154B"/>
+<rect x="540" y="96" width="12" height="6" fill="#FF3D9A"/>
+<rect x="558" y="96" width="6" height="6" fill="#4A154B"/>
+<rect x="564" y="96" width="12" height="6" fill="#67E8F9"/>
+<rect x="522" y="102" width="6" height="6" fill="#4A154B"/>
+<rect x="528" y="102" width="12" height="6" fill="#FFD54F"/>
+<rect x="540" y="102" width="12" height="6" fill="#FF3D9A"/>
+<rect x="558" y="102" width="6" height="6" fill="#4A154B"/>
+<rect x="564" y="102" width="12" height="6" fill="#67E8F9"/>
+<rect x="522" y="108" width="6" height="6" fill="#4A154B"/>
+<rect x="528" y="108" width="12" height="6" fill="#FFD54F"/>
+<rect x="540" y="108" width="12" height="6" fill="#FF3D9A"/>
+<rect x="558" y="108" width="6" height="6" fill="#4A154B"/>
+<rect x="564" y="108" width="12" height="6" fill="#67E8F9"/>
+<rect x="522" y="114" width="54" height="6" fill="#4A154B"/>
+</g>
+
+    <!-- Info box -->
+    <rect x="462" y="136" width="174" height="74" fill="#4A154B"/>
+    <rect x="464" y="138" width="170" height="70" fill="#FFF8FB"/>
+    <text x="549" y="153" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="11" font-weight="900" fill="#C2185B">RESTAURANT</text>
+    <text x="549" y="166" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="11" font-weight="900" fill="#C2185B">REVENUE DA</text>
+    <text x="549" y="180" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="9.2" font-weight="700" fill="#4A154B">Python · Power BI</text>
+    <text x="549" y="191" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="9.2" font-weight="700" fill="#4A154B">Jupyter · ML KPIs</text>
+    <text x="549" y="204" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="9" font-weight="900" fill="#AD1457">ATK/2700  DEF/2400</text>
+  </g>
+  <g class="cardFloat" style="animation-delay:0.75s">
+    <!-- Card outer pixel border -->
+    <rect x="668" y="8" width="198" height="210" fill="#4A154B"/>
+    <rect x="666" y="10" width="202" height="206" fill="#4A154B"/>
+    <rect x="670" y="12" width="194" height="202" fill="#FFD54F"/>
+    <rect x="674" y="16" width="186" height="194" fill="#F8A5C2"/>
+
+    <!-- Header bar -->
+    <rect x="680" y="22" width="174" height="20" fill="#4A154B"/>
+    <rect x="682" y="24" width="170" height="16" fill="#E91E63"/>
+    <text x="767" y="35" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="9.5" font-weight="900" fill="#FFFDE7">FUSION · FULLSTACK</text>
+
+    <!-- Art panel -->
+    <rect x="680" y="48" width="174" height="82" fill="#4A154B"/>
+    <rect x="682" y="50" width="170" height="78" fill="#FFF4F9"/>
+    <rect x="688" y="56" width="158" height="66" fill="#FFE0F0"/>
+    <g>
+<rect x="758" y="78" width="24" height="6" fill="#4A154B"/>
+<rect x="740" y="84" width="6" height="6" fill="#4A154B"/>
+<rect x="752" y="84" width="6" height="6" fill="#4A154B"/>
+<rect x="758" y="84" width="24" height="6" fill="#67E8F9"/>
+<rect x="782" y="84" width="6" height="6" fill="#4A154B"/>
+<rect x="740" y="90" width="12" height="6" fill="#4A154B"/>
+<rect x="752" y="90" width="12" height="6" fill="#67E8F9"/>
+<rect x="764" y="90" width="12" height="6" fill="#FFFFFF"/>
+<rect x="776" y="90" width="12" height="6" fill="#67E8F9"/>
+<rect x="788" y="90" width="6" height="6" fill="#4A154B"/>
+<rect x="740" y="96" width="12" height="6" fill="#4A154B"/>
+<rect x="752" y="96" width="6" height="6" fill="#67E8F9"/>
+<rect x="758" y="96" width="6" height="6" fill="#FFFFFF"/>
+<rect x="764" y="96" width="12" height="6" fill="#2E0C31"/>
+<rect x="776" y="96" width="6" height="6" fill="#FFFFFF"/>
+<rect x="782" y="96" width="6" height="6" fill="#67E8F9"/>
+<rect x="788" y="96" width="6" height="6" fill="#4A154B"/>
+<rect x="740" y="102" width="12" height="6" fill="#4A154B"/>
+<rect x="752" y="102" width="36" height="6" fill="#67E8F9"/>
+<rect x="788" y="102" width="6" height="6" fill="#4A154B"/>
+<rect x="740" y="108" width="6" height="6" fill="#4A154B"/>
+<rect x="758" y="108" width="24" height="6" fill="#4A154B"/>
+</g>
+
+    <!-- Info box -->
+    <rect x="680" y="136" width="174" height="74" fill="#4A154B"/>
+    <rect x="682" y="138" width="170" height="70" fill="#FFF8FB"/>
+    <text x="767" y="153" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="11" font-weight="900" fill="#C2185B">AQUALIFE</text>
+    <text x="767" y="166" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="11" font-weight="900" fill="#C2185B">E-COMMERCE</text>
+    <text x="767" y="180" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="9.2" font-weight="700" fill="#4A154B">Python · SQL · BI</text>
+    <text x="767" y="191" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="9.2" font-weight="700" fill="#4A154B">Shop &amp; Revenue App</text>
+    <text x="767" y="204" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="9" font-weight="900" fill="#AD1457">ATK/2600  DEF/2300</text>
+  </g>
+</svg>
